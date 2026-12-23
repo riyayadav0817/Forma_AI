@@ -11,7 +11,7 @@ Forma AI helps users create and manage insurance claims through a simple guided 
 ### 🔐 Authentication 
 
 * User registration
-* User login
+* User login                       
 * JWT-based authentication
 * Password hashing with bcrypt
 * Protected application routes

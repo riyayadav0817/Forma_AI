@@ -4,7 +4,7 @@
 
 Forma AI helps users create and manage insurance claims through a simple guided workflow. Users can create an account, log in securely, describe an incident in natural language, automatically extract claim information, review the generated fields, attach supporting evidence, and manage saved claims.
 
----
+--- 
 
 ## ✨ Features 
 
